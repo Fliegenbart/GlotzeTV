@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.gradle
+.playwright-cli
+*.tsbuildinfo
+android/local.properties
+ios/App/App.xcworkspace/xcuserdata
+ios/App/App.xcodeproj/xcuserdata
